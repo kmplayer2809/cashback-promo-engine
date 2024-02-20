@@ -1,0 +1,31 @@
+import { cashbackFor } from "./calculator.js";
+import type { CashbackConfig } from "./config.js";
+
+export interface Payment {
+  id: string;
+  walletId: string;
+  amount: number;
+  paidAt: Date;
+}
+
+export interface WalletCredit {
+  credit(walletId: string, amount: number, idempotencyKey: string): Promise<void>;
+}
+
+/** Giao dịch đã qua settle_delay_minutes kể từ lúc thanh toán thì mới được trả cashback. */
+export function isDue(p: Payment, cfg: CashbackConfig, now: Date): boolean {
+  return now.getTime() - p.paidAt.getTime() >= cfg.settle_delay_minutes * 60_000;
+}
+
+export async function payDue(payments: Payment[], cfg: CashbackConfig, wallet: WalletCredit, now = new Date()): Promise<number> {
+  let paid = 0;
+  for (const p of payments) {
+    if (!isDue(p, cfg, now)) continue;
+    const amount = cashbackFor(p.amount, cfg);
+    if (amount > 0) {
+      await wallet.credit(p.walletId, amount, `cashback:${p.id}`);
+      paid += amount;
+    }
+  }
+  return paid;
+}
