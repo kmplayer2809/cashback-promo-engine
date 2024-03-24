@@ -23,3 +23,7 @@ export class BudgetTracker {
     this.spent += amount;
   }
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm metric ngân sách còn lại
