@@ -27,3 +27,4 @@ export class BudgetTracker {
 
 // == ghi chú thay đổi ==
 // - Thêm metric ngân sách còn lại
+// - Log khi chiến dịch chạm ngưỡng ngân sách
