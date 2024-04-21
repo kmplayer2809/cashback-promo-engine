@@ -1,0 +1,7 @@
+import type { CashbackConfig } from "./config.js";
+
+/** Cashback của một giao dịch (VND): làm tròn xuống, không vượt max_per_tx. */
+export function cashbackFor(amount: number, cfg: CashbackConfig): number {
+  if (amount <= 0) return 0;
+  return Math.min(Math.floor((amount * cfg.rate_percent) / 100), cfg.max_per_tx);
+}
