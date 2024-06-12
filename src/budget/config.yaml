@@ -1,0 +1,5 @@
+# Ngân sách chiến dịch khuyến mãi
+budget:
+  daily_cap_vnd: 200000000
+  # còn dưới ngưỡng này (phần trăm ngân sách ngày) thì dừng trả thưởng
+  stop_threshold_percent: 5
