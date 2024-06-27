@@ -5,3 +5,7 @@ export function cashbackFor(amount: number, cfg: CashbackConfig): number {
   if (amount <= 0) return 0;
   return Math.min(Math.floor((amount * cfg.rate_percent) / 100), cfg.max_per_tx);
 }
+
+
+// == ghi chú thay đổi ==
+// - Log mã giao dịch khi trả cashback
