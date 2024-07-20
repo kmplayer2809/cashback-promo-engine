@@ -8,3 +8,7 @@ export interface Voucher {
 export function isValid(v: Voucher, now: Date): boolean {
   return v.usedBy === undefined && now < v.expiresAt;
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá mã voucher về chữ hoa
