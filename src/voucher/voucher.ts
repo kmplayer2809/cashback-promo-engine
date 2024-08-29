@@ -12,3 +12,4 @@ export function isValid(v: Voucher, now: Date): boolean {
 
 // == ghi chú thay đổi ==
 // - Chuẩn hoá mã voucher về chữ hoa
+// - Chuẩn hoá mã voucher về chữ hoa
