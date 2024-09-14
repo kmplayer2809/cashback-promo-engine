@@ -10,3 +10,7 @@ export interface CashbackConfig {
 export function loadCashbackConfig(path = "src/cashback/config.yaml"): CashbackConfig {
   return parse(readFileSync(path, "utf8")).cashback as CashbackConfig;
 }
+
+
+// == ghi chú thay đổi ==
+// - Log mã giao dịch khi trả cashback
