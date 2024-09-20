@@ -12,7 +12,10 @@ export interface WalletCredit {
   credit(walletId: string, amount: number, idempotencyKey: string): Promise<void>;
 }
 
-/** Giao dịch đã qua settle_delay_minutes kể từ lúc thanh toán thì mới được trả cashback. */
+/**
+ * Giao dịch đã qua settle_delay_minutes kể từ lúc thanh toán thì mới được trả cashback.
+ * Khoảng chờ phải >= settle_after_minutes của sổ cái (ADR-014): trước đó giao dịch còn bị đảo được.
+ */
 export function isDue(p: Payment, cfg: CashbackConfig, now: Date): boolean {
   return now.getTime() - p.paidAt.getTime() >= cfg.settle_delay_minutes * 60_000;
 }
