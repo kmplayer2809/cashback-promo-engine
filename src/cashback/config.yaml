@@ -1,6 +1,6 @@
 # Cashback: trả thưởng vào ví sau giao dịch thanh toán
 cashback:
   # chỉ trả cashback cho giao dịch đã qua khoảng chờ này (phút)
-  settle_delay_minutes: 10
+  settle_delay_minutes: 30
   rate_percent: 2
   max_per_tx: 50000
