@@ -9,3 +9,4 @@ export function cashbackFor(amount: number, cfg: CashbackConfig): number {
 
 // == ghi chú thay đổi ==
 // - Log mã giao dịch khi trả cashback
+// - Log mã giao dịch khi trả cashback
