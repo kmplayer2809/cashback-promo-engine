@@ -13,3 +13,7 @@ export async function redeem(store: VoucherStore, code: string, walletId: string
   await store.save(v);
   return v.discount;
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá mã voucher về chữ hoa
