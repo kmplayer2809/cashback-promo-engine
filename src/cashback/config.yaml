@@ -4,3 +4,7 @@ cashback:
   settle_delay_minutes: 30
   rate_percent: 2
   max_per_tx: 50000
+
+
+# == ghi chú thay đổi ==
+# - Thêm metric tổng cashback mỗi giờ
