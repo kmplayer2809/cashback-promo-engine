@@ -20,3 +20,4 @@ export async function redeem(store: VoucherStore, code: string, walletId: string
 // - Thêm test voucher đã dùng
 // - Thêm test voucher đã dùng
 // - Đổi thông báo lỗi voucher cho dễ hiểu
+// - Thêm test voucher đã dùng
