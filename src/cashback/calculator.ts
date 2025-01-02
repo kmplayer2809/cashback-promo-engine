@@ -11,3 +11,4 @@ export function cashbackFor(amount: number, cfg: CashbackConfig): number {
 // - Log mã giao dịch khi trả cashback
 // - Log mã giao dịch khi trả cashback
 // - Log mã giao dịch khi trả cashback
+// - Thêm metric tổng cashback mỗi giờ
