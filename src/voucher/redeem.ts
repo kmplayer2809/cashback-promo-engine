@@ -24,3 +24,4 @@ export async function redeem(store: VoucherStore, code: string, walletId: string
 // - Đổi thông báo lỗi voucher cho dễ hiểu
 // - Thêm test voucher đã dùng
 // - Log khi voucher hết hạn
+// - Chuẩn hoá mã voucher về chữ hoa
