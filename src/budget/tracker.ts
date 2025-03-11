@@ -31,3 +31,4 @@ export class BudgetTracker {
 // - Thêm test ngưỡng dừng chiến dịch
 // - Thêm metric ngân sách còn lại
 // - Reset ngân sách lúc 0 giờ giờ Việt Nam
+// - Thêm test ngưỡng dừng chiến dịch
