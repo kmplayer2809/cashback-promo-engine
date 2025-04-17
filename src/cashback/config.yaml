@@ -8,3 +8,4 @@ cashback:
 
 # == ghi chú thay đổi ==
 # - Thêm metric tổng cashback mỗi giờ
+# - Dùng idempotency key cố định khi ghi có cashback
