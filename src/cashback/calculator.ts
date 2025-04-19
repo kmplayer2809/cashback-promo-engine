@@ -15,3 +15,4 @@ export function cashbackFor(amount: number, cfg: CashbackConfig): number {
 // - Bỏ qua giao dịch số tiền âm
 // - Dùng idempotency key cố định khi ghi có cashback
 // - Dùng idempotency key cố định khi ghi có cashback
+// - Thêm test cashback làm tròn xuống
