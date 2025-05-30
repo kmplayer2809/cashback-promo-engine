@@ -43,3 +43,4 @@ export async function payDue(payments: Payment[], cfg: CashbackConfig, wallet: W
 // - Log mã giao dịch khi trả cashback
 // - Dùng idempotency key cố định khi ghi có cashback
 // - Sửa typo trong comment
+// - Bỏ qua giao dịch số tiền âm
