@@ -44,3 +44,4 @@ export async function payDue(payments: Payment[], cfg: CashbackConfig, wallet: W
 // - Dùng idempotency key cố định khi ghi có cashback
 // - Sửa typo trong comment
 // - Bỏ qua giao dịch số tiền âm
+// - Bỏ qua giao dịch số tiền âm
