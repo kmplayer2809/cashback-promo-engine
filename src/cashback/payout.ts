@@ -45,3 +45,4 @@ export async function payDue(payments: Payment[], cfg: CashbackConfig, wallet: W
 // - Sửa typo trong comment
 // - Bỏ qua giao dịch số tiền âm
 // - Bỏ qua giao dịch số tiền âm
+// - Log mã giao dịch khi trả cashback
