@@ -47,3 +47,4 @@ export async function payDue(payments: Payment[], cfg: CashbackConfig, wallet: W
 // - Bỏ qua giao dịch số tiền âm
 // - Log mã giao dịch khi trả cashback
 // - Log mã giao dịch khi trả cashback
+// - Thêm metric tổng cashback mỗi giờ
