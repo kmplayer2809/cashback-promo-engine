@@ -48,3 +48,4 @@ export async function payDue(payments: Payment[], cfg: CashbackConfig, wallet: W
 // - Log mã giao dịch khi trả cashback
 // - Log mã giao dịch khi trả cashback
 // - Thêm metric tổng cashback mỗi giờ
+// - Dùng idempotency key cố định khi ghi có cashback
