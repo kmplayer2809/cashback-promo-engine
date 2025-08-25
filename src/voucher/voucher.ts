@@ -16,3 +16,4 @@ export function isValid(v: Voucher, now: Date): boolean {
 // - Log khi voucher hết hạn
 // - Thêm test voucher đã dùng
 // - Thêm test voucher đã dùng
+// - Đổi thông báo lỗi voucher cho dễ hiểu
